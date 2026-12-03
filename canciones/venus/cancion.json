@@ -9,6 +9,7 @@
   "notas": "Versión beta del backing track.",
   "pistas": [
     {"id": "bateria", "nombre": "Batería", "archivo": "stems/bateria.m4a", "grupo": "Instrumentos", "fuente": "Batería", "v": 1},
+    {"id": "bajo", "nombre": "Bajo", "archivo": "stems/bajo.m4a", "grupo": "Instrumentos", "fuente": "Bajo (grabación 2026-11-08)", "v": 1},
     {"id": "piano", "nombre": "Piano", "archivo": "stems/piano.m4a", "grupo": "Instrumentos", "fuente": "Piano", "v": 1},
     {"id": "guitarra-electrica", "nombre": "Guitarra eléctrica", "archivo": "stems/guitarra-electrica.m4a", "grupo": "Instrumentos", "fuente": "Guitarra Eléctrica", "v": 1},
     {"id": "trompeta", "nombre": "Trompeta", "archivo": "stems/trompeta.m4a", "grupo": "Instrumentos", "fuente": "Trpt", "v": 1},
